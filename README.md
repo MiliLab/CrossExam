@@ -42,7 +42,7 @@ The benchmark contains **2,709 human-verified problems** and **13,979 atomic vis
 </p>
 
 <p align="center">
-  Figure 1. CrossExam dataset and evaluation.
+  Figure 1. Overview of CrossExam.
 </p>
 
 ## Release Status
